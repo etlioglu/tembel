@@ -1,0 +1,1 @@
+[Using uv to build and install Python CLI apps](https://mathspp.com/blog/using-uv-to-build-and-install-python-cli-apps)
